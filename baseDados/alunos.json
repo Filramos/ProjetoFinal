@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Maria Santos",
+    "numeroAluno": "2301234",
+    "email": "maria.santos@aluno.pt",
+    "curso": "Engenharia Informática"
+  },
+  {
+    "nome": "João Alves",
+    "numeroAluno": "2301567",
+    "email": "joao.alves@aluno.pt",
+    "curso": "Engenharia Informática"
+  },
+  {
+    "nome": "Ricardo Pereira",
+    "numeroAluno": "2301988",
+    "email": "ricardo.p@aluno.pt",
+    "curso": "Tecnologias Web"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "nome": "Luís",
+    "apelido": "Barbosa",
+    "username": "lbarbosa",
+    "email": "lbarbosa@uab.pt",
+    "especialidade": "Programação Web",
+    "password_hash": "$2a$10$f1hoJK81oqC1xZyoWdvcF..." 
+  },
+  {
+    "nome": "Ricardo",
+    "apelido": "Batista",
+    "username": "rbatista",
+    "email": "rbatista@uab.pt",
+    "especialidade": "Bases de Dados",
+    "password_hash": "$2a$10$f1hoJK81oqC1xZyoWdvcF..."
+  }
+]
